@@ -2,44 +2,34 @@
 
 I’m a developer who enjoys building practical, user-friendly projects across web development, automation, and AI-assisted tools.
 
-My GitHub reflects a mix of:
-- **Frontend and full-stack web apps** using React, Next.js, TypeScript, JavaScript, HTML, and Python
-- **Productivity and utility tools** such as browser extensions, calculators, form parsers, and timers
-- **Learning projects and prototypes** including games, todo apps, and experimental builds
-- **AI and data-related work** spanning chatbot simulations, Snowflake/API integrations, and workflow-focused applications
 
-## What I’ve been working on
+## What I'm working on
 
-Some of my recent projects include:
-- **jab-ai** — a job application assistant
-- **my-site** — my personal site
-- **screen-timer-chrome-plugin** — browser tools for focus and screen-time management
-- **price-calculator** — a grocery price comparison tool
-- **react-nextjs-sql-auth** — a full-stack starter with auth and SQL integration
-- **tic-tac-toe-kids** and **math-subtract** — simple educational games
-
-## Interests
-
-I’m especially interested in:
-- Building simple tools that solve everyday problems
-- Creating clean, accessible web experiences
-- Exploring AI-powered applications
-- Working on practical projects that combine usability, learning, and real-world value
+- **[HailARide](https://github.com/cherylfernandes07/hailaride)** — Autonomous taxi hailing platform built for the AWS Strands Hackathon. Go API gateway, Python FastAPI with Strands Decider 2B, Amazon Bedrock Guardrails, and a React/Mapbox live map for a simulated fleet.
+- **[Travel Planner A2A](https://github.com/cherylfernandes07/travel-planner-a2a)** — Multi-agent travel planner using the A2A protocol. Five cooperating agents, FastAPI, Next.js, Groq, Redis, NeonDB, and Clerk auth. Deployed on Railway and Vercel.
+- **LoopChat** — AI prior-authorization platform built for the Alibaba Cloud x AMD Agent Builder Challenge. Next.js, Qwen via DashScope, RAG pipeline, NeonDB. Presented at Demo Day, August 2026.
+- **Talk to My Resume** — RAG-powered resume Q&A. Upload a PDF, ask questions, get grounded answers via Groq. FastAPI, pgvector, Sentence Transformers, LibreChat.
+- **my-site** — Personal site with an AI chat assistant that answers questions about my resume. Next.js, Gemini Flash, Fuse.js, Neon Postgres.
 
 ## Tech I work with
 
-- **Languages:** TypeScript, JavaScript, Python, HTML, SQL
-- **Frameworks & Libraries:** React, Next.js, Redux, Tailwind, Flask
-- **Other areas:** APIs, browser extensions, automation, data tools, AI workflows
+- **Languages:** TypeScript, JavaScript, Python, Go, Java, SQL
+- **Frontend:** React 18/19, Next.js, Angular (NgRx/NGXS), Tailwind, Radix, Accessibility (WCAG)
+- **Backend & Data:** FastAPI, REST/WebSockets, PostgreSQL (Neon), DynamoDB, Redis
+- **AI / LLM:** RAG, LangGraph/LangChain, CrewAI/AutoGen, MCP/A2A, Agentic Workflows
+- **Cloud & DevOps:** AWS (Bedrock, Lambda), Azure (OpenAI, AI Search), Alibaba Cloud, Docker, Vercel
 
-## About this GitHub
+## Interests
 
-This space is where I share personal projects, experiments, learning work, and app ideas.  
-Some repositories are polished builds, while others are prototypes and playgrounds for exploring new tools and concepts.
+- Agentic AI systems and multi-agent coordination
+- Real-time, event-driven architectures
+- Accessible, responsive frontend engineering
+- ML applied to audio and environmental data
 
-Thanks for stopping by!
+## Older work
 
-I have my older repos at, https://github.com/joanferns00. It includes projects like, react-backbone, u2f-ref-code, titlegenerator using Java and joanferns00/aurelia-redux which was promising a while ago.
+My earlier repos are at [github.com/joanferns00](https://github.com/joanferns00) — including `react-backbone`, `u2f-ref-code`, a Java title generator, and `aurelia-redux`.
 
-<!--
-**cherylfernandes07/cherylfernandes07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+
+*Founder of Nirvaan Labs · Mentoring · Open-source contributor*
