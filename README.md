@@ -5,6 +5,7 @@ I’m a developer who enjoys building practical, user-friendly projects across w
 
 ## What I'm working on
 
+- **[DeskMate]** — DeskMate is an AI front desk for small clinics and service businesses. Built to handle the calls, texts, and inquiries that fall through the cracks after hours. When a call is missed, it transcribes the voicemail, follows up by text to qualify the lead, books the appointment, and delivers a morning briefing of everything that came in overnight.
 - **[HailARide](https://github.com/cherylfernandes07/hailaride)** — Autonomous taxi hailing platform built for the AWS Strands Hackathon. Go API gateway, Python FastAPI with Strands Decider 2B, Amazon Bedrock Guardrails, and a React/Mapbox live map for a simulated fleet.
 - **[Travel Planner A2A](https://github.com/cherylfernandes07/travel-planner-a2a)** — Multi-agent travel planner using the A2A protocol. Five cooperating agents, FastAPI, Next.js, Groq, Redis, NeonDB, and Clerk auth. Deployed on Railway and Vercel.
 - **LoopChat** — AI prior-authorization platform built for the Alibaba Cloud x AMD Agent Builder Challenge. Next.js, Qwen via DashScope, RAG pipeline, NeonDB. Presented at Demo Day, August 2026.
